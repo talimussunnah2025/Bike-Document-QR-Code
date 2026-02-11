@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MD RAFIQUL ISLAM - Digital CV</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Font Awesome for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #0b2e13, #1e5128);
+        color: #fff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+    }
+
+    .card {
+        background: #0f3d1f;
+        width: 350px;
+        border-radius: 15px;
+        padding: 20px;
+        text-align: center;
+        box-shadow: 0 0 25px rgba(0,0,0,0.6);
+        border: 2px solid #c9a227;
+    }
+
+    .photo img {
+        width: 130px;
+        height: 130px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 4px solid #c9a227;
+        margin-bottom: 15px;
+    }
+
+    h1 {
+        font-size: 22px;
+        margin: 5px 0;
+        letter-spacing: 1px;
+    }
+
+    .info {
+        font-size: 14px;
+        margin: 6px 0;
+        color: #e0e0e0;
+    }
+
+    .buttons {
+        margin: 15px 0;
+    }
+
+    .btn {
+        display: block;
+        text-decoration: none;
+        margin: 10px 0;
+        padding: 12px;
+        border-radius: 8px;
+        font-weight: bold;
+        background: #c9a227;
+        color: #0b2e13;
+        transition: 0.3s;
+    }
+
+    .btn i {
+        margin-right: 8px;
+    }
+
+    .btn:hover {
+        background: #e6c94a;
+        transform: scale(1.03);
+    }
+
+    .qr {
+        margin-top: 15px;
+    }
+
+    .qr p {
+        font-size: 13px;
+        margin-bottom: 8px;
+        color: #ddd;
+    }
+
+    footer {
+        margin-top: 10px;
+        font-size: 11px;
+        color: #aaa;
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <div class="photo">
+        <img src="https://i.ibb.co.com/QGPjjkZ/Cpl-RAfik.jpg" alt="MD RAFIQUL ISLAM">
+    </div>
+
+    <h1>MD RAFIQUL ISLAM</h1>
+    <div class="info">Address: 1 PARA CDO BN</div>
+    <div class="info">Mobile: 01725-858391</div>
+
+    <div class="buttons">
+        <a class="btn" href="https://drive.google.com/drive/folders/1u6UqjLddxi2vatcwVGHQk343na_Nmc2X" target="_blank">
+            <i class="fa-solid fa-motorcycle"></i> Bike Document
+        </a>
+
+        <a class="btn" href="tel:01725858391">
+            <i class="fa-solid fa-phone"></i> Call
+        </a>
+    </div>
+
+    <div class="qr">
+        <p>Scan for Lifetime Digital CV</p>
+        <div id="qrcode"></div>
+    </div>
+
+    <footer>
+        Army Style Digital Identity
+    </footer>
+</div>
+
+<!-- QR Code Script -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+    new QRCode(document.getElementById("qrcode"), {
+        text: window.location.href,
+        width: 120,
+        height: 120,
+        colorDark : "#c9a227",
+        colorLight : "#0f3d1f",
+        correctLevel : QRCode.CorrectLevel.H
+    });
+</script>
+
+</body>
+</html>
